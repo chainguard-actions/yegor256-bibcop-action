@@ -8,7 +8,7 @@ branding:
   color: orange
 runs:
   using: 'docker'
-  image: 'docker://yegor256/bibcop-action@sha256:c43d73a2701d69a1639004f328a3fb71dbe7be67a9aedb92162667c4dc418b6f' # 0.0.4
+  image: 'docker://yegor256/bibcop-action:0.0.4@sha256:c43d73a2701d69a1639004f328a3fb71dbe7be67a9aedb92162667c4dc418b6f'
 inputs:
   opts:
     description: 'Command-line options for the bibcop tool'
